@@ -2,8 +2,8 @@
 public class findInMountainArray {
 
     public static void main(String[] args) {
-        int[] mountainArr = {4,2,1};
-        int target = 1;
+        int[] mountainArr = {1,2,3,4,5,3,1};
+        int target = 3;
 
         int index = bitonicArr(mountainArr, target);
 
@@ -15,11 +15,7 @@ public class findInMountainArray {
             System.out.println(
                 mountainArrRight(mountainArr, target, index)
                 );
-        }
-    
-
-   
-
+        } 
     }
 
     static int bitonicArr(int[] mountainArr, int target) {
